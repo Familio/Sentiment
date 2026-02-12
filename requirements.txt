@@ -1,0 +1,4 @@
+tweepy
+finnhub-python
+nltk
+pandas
