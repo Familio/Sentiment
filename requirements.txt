@@ -1,4 +1,5 @@
-tweepy
 finnhub-python
 nltk
 pandas
+streamlit
+plotly
